@@ -6,7 +6,7 @@ C programming problems & assignments ·
 
 ![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Problems](https://img.shields.io/badge/Problems-250%2B-success?style=for-the-badge)
-![Semester](https://img.shields.io/badge/Semester-2nd-orange?style=for-the-badge)
+
 
 *Learn → Code → Debug → Improve → Repeat* 🔁
 
